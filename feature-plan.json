@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "current_feature": "txguard-health-check",
+  "features": [
+    {
+      "id": "txguard-health-check",
+      "title": "TxGuard Health Check Endpoint",
+      "status": "done",
+      "acceptance": [
+        "GET /health returns 200 with JSON { \"status\": \"ok\" }",
+        "GET /txguard/status returns 200 with basic TxGuard integration status"
+      ],
+      "implementation": [
+        "app/api.py: FastAPI app with health and status endpoints"
+      ],
+      "tests": [
+        "tests/test_health.py: pytest tests basic endpoints"
+      ]
+    }
+  ]
+}
